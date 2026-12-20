@@ -83,38 +83,38 @@ Auto-updated by GitHub Actions every 2 hours for official viewing paths and priv
 
 | Metric | Value |
 |---|---:|
-| Last updated | 2026-12-20T09:53:54.501Z |
+| Last updated | 2026-12-20T15:31:54.830Z |
 | Source mode | official websites |
 | Total entries checked | 212 |
-| Online | 160 |
+| Online | 159 |
 | Slow / warning | 5 |
-| Offline | 47 |
-| Health score | 77% |
+| Offline | 48 |
+| Health score | 76% |
 | Countries | 63 |
 | Categories | 2 |
 
 | Country | Entry | Status | Latency ms | Host | Checked at |
 |---|---|---|---:|---|---|
-| AU | 7plus Sport | ONLINE | 44 | 7plus.com.au | 2026-12-20T09:53:40.720Z |
-| PT | A Bola | ONLINE | 122 | www.abola.pt | 2026-12-20T09:53:32.399Z |
-| AU | ABC Sport | ONLINE | 172 | www.abc.net.au | 2026-12-20T09:53:39.400Z |
-| JP | ABEMA | ONLINE | 503 | abema.tv | 2026-12-20T09:52:59.379Z |
-| JP | ABEMA Sports | ONLINE | 579 | abema.tv | 2026-12-20T09:53:40.723Z |
-| AE | Abu Dhabi Sports | ONLINE | 832 | adsports.ae | 2026-12-20T09:52:34.937Z |
-| CL | ADN Deportes | ONLINE | 1262 | www.adnradio.cl | 2026-12-20T09:53:44.942Z |
-| PE | América Televisión | ONLINE | 203 | www.americatv.com.pe | 2026-12-20T09:53:03.033Z |
-| DE | ARD / Das Erste | ONLINE | 775 | www.daserste.de | 2026-12-20T09:52:42.759Z |
-| SA | Arriyadiyah | ONLINE | 309 | www.arriyadiyah.com | 2026-12-20T09:53:49.180Z |
-| MY | Astro Arena | ONLINE | 132 | www.astro.com.my | 2026-12-20T09:53:51.906Z |
-| GB | BBC | ONLINE | 30 | www.bbc.co.uk | 2026-12-20T09:52:45.373Z |
-| GB | BBC iPlayer | ONLINE | 80 | www.bbc.co.uk | 2026-12-20T09:52:45.374Z |
-| GB | BBC Sport | ONLINE | 60 | www.bbc.co.uk | 2026-12-20T09:53:22.327Z |
-| DE | BILD Sport | ONLINE | 349 | sportbild.bild.de | 2026-12-20T09:53:30.665Z |
-| US | Bleacher Report | ONLINE | 55 | bleacherreport.com | 2026-12-20T09:53:20.513Z |
-| CO | Caracol TV | ONLINE | 65 | www.caracoltv.com | 2026-12-20T09:52:42.757Z |
-| CA | CBC Sports | ONLINE | 214 | www.cbc.ca | 2026-12-20T09:53:21.938Z |
-| US | CBS Sports | ONLINE | 54 | www.cbssports.com | 2026-12-20T09:53:20.513Z |
-| CN | CCTV | ONLINE | 695 | sports.cctv.com | 2026-12-20T09:52:40.419Z |
+| AU | 7plus Sport | ONLINE | 1323 | 7plus.com.au | 2026-12-20T15:31:32.722Z |
+| PT | A Bola | ONLINE | 653 | www.abola.pt | 2026-12-20T15:31:29.027Z |
+| JP | ABEMA | ONLINE | 842 | abema.tv | 2026-12-20T15:30:52.975Z |
+| JP | ABEMA Sports | ONLINE | 1690 | abema.tv | 2026-12-20T15:31:32.724Z |
+| AE | Abu Dhabi Sports | ONLINE | 1218 | adsports.ae | 2026-12-20T15:30:22.213Z |
+| CL | ADN Deportes | ONLINE | 451 | www.adnradio.cl | 2026-12-20T15:31:42.322Z |
+| QA | Al Kass | ONLINE | 83 | www.alkass.net | 2026-12-20T15:30:59.938Z |
+| QA | Al Kass Sports | ONLINE | 60 | www.alkass.net | 2026-12-20T15:31:44.922Z |
+| PE | América Televisión | ONLINE | 476 | www.americatv.com.pe | 2026-12-20T15:30:57.328Z |
+| DE | ARD / Das Erste | ONLINE | 1783 | www.daserste.de | 2026-12-20T15:30:34.028Z |
+| SA | Arriyadiyah | ONLINE | 353 | www.arriyadiyah.com | 2026-12-20T15:31:44.923Z |
+| ES | AS | ONLINE | 1150 | as.com | 2026-12-20T15:31:27.149Z |
+| MY | Astro Arena | ONLINE | 374 | www.astro.com.my | 2026-12-20T15:31:46.286Z |
+| GB | BBC | ONLINE | 145 | www.bbc.co.uk | 2026-12-20T15:30:38.969Z |
+| GB | BBC iPlayer | ONLINE | 186 | www.bbc.co.uk | 2026-12-20T15:30:38.970Z |
+| GB | BBC Sport | ONLINE | 126 | www.bbc.co.uk | 2026-12-20T15:31:17.895Z |
+| FR | beIN SPORTS France | ONLINE | 2015 | www.beinsports.com | 2026-12-20T15:30:36.255Z |
+| DE | BILD Sport | ONLINE | 549 | sportbild.bild.de | 2026-12-20T15:31:27.148Z |
+| US | Bleacher Report | ONLINE | 233 | bleacherreport.com | 2026-12-20T15:31:16.223Z |
+| BG | BNT | ONLINE | 2280 | bnt.bg | 2026-12-20T15:30:24.368Z |
 
 Machine-readable outputs:
 
